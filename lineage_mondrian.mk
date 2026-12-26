@@ -8,7 +8,7 @@
 $(call inherit-product, device/xiaomi/mondrian/device.mk)
 
 # On-device photo text recognition.
-$(call inherit-product-if-exists, vendor/arkui/album_ai_models/ocr/album-ai-ocr.mk)
+$(call inherit-product-if-exists, packages/apps/Albums/models/ocr/album-ai-ocr.mk)
 
 # Inherit from common lineage configuration
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
